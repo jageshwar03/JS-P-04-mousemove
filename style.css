@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    position: relative;
+}
+.cursor{
+height: 20px;
+width: 20px;
+ background-color: rgb(245, 245, 245); 
+mix-blend-mode: difference;
+border-radius: 50%;
+position: absolute;
+transform: translate(-50%, -50%);
+}
+h1{
+ font-size: 250px;
+ user-select: none;
+}
